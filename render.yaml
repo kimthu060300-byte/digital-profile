@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: digital-profile
+    runtime: python
+    runtimeVersion: 3.9
+    startCommand: python3 server.py
+    port: 8000
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: 1

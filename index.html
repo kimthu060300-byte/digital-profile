@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Profile - Nguyễn Thị Kim Thư</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="config.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="profile-card">
+            <!-- Avatar Section -->
+            <div class="avatar-section">
+                <img src="https://lh3.googleusercontent.com/d/1cTOkfjSKo2-khsXQOgMZwqDgcRZG53vN=w300" 
+                     alt="Avatar" class="avatar">
+            </div>
+
+            <!-- Profile Information -->
+            <div class="info-section">
+                <h1 class="name">Nguyễn Thị Kim Thư</h1>
+                <p class="position">Trưởng nhóm TTTH04</p>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider"></div>
+
+            <!-- Social or Additional Info Section -->
+            <div class="details-section">
+            </div>
+
+            <!-- Message Form Section -->
+            <div class="message-section">
+                <h3 class="message-title">Để lại lời nhắn cho tôi</h3>
+                <form id="messageForm" class="message-form">
+                    <input type="text" id="senderName" placeholder="Tên của bạn" required class="form-input">
+                    <textarea id="messageContent" placeholder="Lời nhắn của bạn..." required class="form-textarea"></textarea>
+                    <button type="submit" class="btn-send">Gửi lời nhắn</button>
+                </form>
+                <div id="messagesList" class="messages-list"></div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="buttons-section">
+                <a href="https://www.facebook.com/nt.kimthu.00" target="_blank" class="btn btn-primary">Xem Facebook</a>
+                <button class="btn btn-secondary">Tặng Quà</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
